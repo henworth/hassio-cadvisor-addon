@@ -1,12 +1,11 @@
 ---
-name: cAdvisor
-version: v0.1.3
-slug: cadvisor
-description: A container metrics exporter for Prometheus
-url: https://github.com/christian-vdz/hassio-cadvisor-addon
+name: Container Metrics Exporter
+version: v0.2.0
+slug: cadvisor  # unchanged from the cAdvisor app, so existing installs update in place
+description: Per-container metrics for Prometheus, compatible with cAdvisor's
+url: https://github.com/henworth/hassio-cadvisor-addon
 webui: http://[HOST]:[PORT:8080]
 watchdog: http://[HOST]:[PORT:8080]/healthz
-init: false
 docker_api: true
 arch:
   - aarch64
@@ -14,4 +13,4 @@ arch:
 ports:
   8080/tcp: 8080
 ports_description:
-  8080/tcp: Web interface
+  8080/tcp: Metrics
